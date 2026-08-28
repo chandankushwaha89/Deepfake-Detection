@@ -1,0 +1,25 @@
+# Python environment and caches
+venv310/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime uploads and extracted frames
+uploads/*
+!uploads/.gitkeep
+backend/uploads/
+frames/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local editor and environment files
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
